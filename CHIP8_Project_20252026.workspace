@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="CHIP8_Project_20252026" Database="" Version="10000">
+  <Project Name="CHIP8_Project_20252026" Path="CHIP8_Project_20252026/CHIP8_Project_20252026.project" Active="Yes"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="CHIP8_Project_20252026" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="CHIP8_Project_20252026" ConfigName="Debug"/>
+      <Project Name="CHIP8_Project_20252026" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
